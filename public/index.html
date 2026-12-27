@@ -1,1 +1,69 @@
-.
+<!DOCTYPE html>
+
+<html lang="ru">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Auto-TO — диагностика автомобилей</title>
+
+  <link rel="stylesheet" href="/styles.css">
+
+</head>
+
+<body>
+
+  <header>
+
+    <a class="logo">AUTO-TO<span>.</span></a>
+
+    <p>Умная диагностика автомобилей</p>
+
+  </header>
+
+  <main>
+
+    <section class="hero">
+
+      <h1>Твой автомобиль.<br><span>Наша диагностика.</span></h1>
+
+      <p>Опиши неисправность и узнай, что может быть причиной проблемы.</p>
+
+      <a href="#diagnostic" class="button">Начать диагностику →</a>
+
+    </section>
+
+    <section id="diagnostic" class="panel">
+
+      <h2>Диагностика автомобиля</h2>
+
+      <form id="form">
+
+        <input name="car" placeholder="Марка, модель, год, двигатель">
+
+        <textarea name="symptoms" placeholder="Опиши, что случилось с автомобилем..." required></textarea>
+
+        <label>Прикрепить фото, видео или звук</label>
+
+        <input type="file" name="media" accept="image/*,video/*,audio/*" multiple>
+
+        <button class="button" type="submit">Проверить неисправность</button>
+
+      </form>
+
+      <div id="output"></div>
+
+    </section>
+
+  </main>
+
+  <footer>© 2026 AUTO-TO</footer>
+
+  <script src="/app.js"></script>
+
+</body>
+
+</html>
